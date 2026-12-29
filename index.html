@@ -592,51 +592,108 @@ form button {
 
 /* FOOTER */
 
-<footer>
-  <div class="container footer-top">
+footer {
+  background:#101722 !important;
+  color:#ffffff !important;
+  padding:40px 0 20px;
+  width:100%;
+}
 
-    <a href="#home" class="logo">
-      <span class="logo-mark">W<span>R</span></span>
-      <span class="logo-name">web<span>region</span>
-        <small>IDEAS INTO IMPACT</small>
-      </span>
-    </a>
+footer .footer-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  padding-bottom:30px;
+  flex-wrap:wrap;
+}
 
-    <p>
-      Designing digital experiences<br>
-      for businesses ready to grow.
-    </p>
+footer .logo,
+footer .logo-name {
+  color:#ffffff;
+}
 
-    <div class="social-links">
-      <!-- Replace these # links with your social media URLs -->
-      <a href="#" target="_blank" aria-label="Instagram" title="Instagram">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
-      </a>
+footer .footer-top p {
+  font-size:12px;
+  color:#aeb8c5;
+}
 
-      <a href="#" target="_blank" aria-label="X" title="X">
-        <svg viewBox="0 0 24 24"><path d="M18.9 3H22l-6.8 7.8L23.2 21h-6.3L12 14.6 6.4 21H3.2l7.3-8.4L2.8 3h6.5l4.5 6zM17.8 19h1.7L8.3 4.9H6.5z"/></svg>
-      </a>
+footer .social-links {
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
 
-      <a href="#" target="_blank" aria-label="Facebook" title="Facebook">
-        <svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8z"/></svg>
-      </a>
-    </div>
+footer .social-links a {
+  color:#aeb8c5;
+  display:flex;
+  align-items:center;
+  transition:color .3s ease;
+}
 
-    <a href="#home" class="back-top">
-      BACK TO TOP ↑
-    </a>
+footer .social-links a:hover {
+  color:#d7ad60;
+}
 
-  </div>
+footer .social-links svg {
+  width:17px;
+  height:17px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+}
 
-  <div class="container footer-bottom">
-    <span>© <span id="year"></span> Web Region. All rights reserved.</span>
-    <span>Hyderabad, India</span>
-  </div>
+footer .social-links a:nth-child(2) svg,
+footer .social-links a:nth-child(3) svg {
+  fill:currentColor;
+  stroke:none;
+}
 
-  <div class="powered-by">
-    Powered by <a href="#home">Web Region Agency</a>
-  </div>
-</footer>
+footer .back-top {
+  color:#d7ad60;
+  text-decoration:none;
+  font-size:11px;
+}
+
+footer .footer-bottom {
+  border-top:1px solid rgba(255,255,255,.15);
+  padding-top:18px;
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+  font-size:10px;
+  color:#9ca7b5;
+}
+
+footer .powered-by {
+  text-align:center;
+  margin-top:20px;
+  font-size:10px;
+  color:#9ca7b5;
+}
+
+footer .powered-by a {
+  color:#d7ad60;
+  text-decoration:none;
+  font-weight:600;
+}
+
+@media(max-width:600px) {
+  footer .footer-top {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  footer .footer-bottom {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  footer .powered-by {
+    text-align:left;
+  }
+}
 
   /* SOCIAL MEDIA ICONS */
 

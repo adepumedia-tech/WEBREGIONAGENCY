@@ -1,0 +1,1098 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Web Region is a Hyderabad digital agency offering website development, SEO, digital marketing and video production.">
+<title>Web Region | Digital Experiences That Grow Businesses</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --dark:#101722;
+  --dark2:#182536;
+  --gold:#d7ad60;
+  --gold-light:#f0d69b;
+  --cream:#f7f6f1;
+  --white:#fff;
+  --text:#202633;
+  --muted:#8993a1;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'DM Sans',sans-serif;
+  color:var(--text);
+  background:var(--cream);
+  line-height:1.7;
+}
+
+a { text-decoration:none; color:inherit; }
+
+.container {
+  width:90%;
+  max-width:1180px;
+  margin:auto;
+}
+
+header {
+  position:absolute;
+  top:0;
+  width:100%;
+  z-index:100;
+  border-bottom:1px solid rgba(255,255,255,.13);
+}
+
+.nav {
+  height:85px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:white;
+  font-family:Manrope,sans-serif;
+  font-size:22px;
+  font-weight:800;
+}
+
+.logo-mark {
+  border:1px solid var(--gold);
+  padding:5px 10px;
+  font-size:19px;
+  letter-spacing:-3px;
+}
+
+.logo-mark span,
+.logo-name span { color:var(--gold); }
+
+.logo-name small {
+  display:block;
+  font:600 8px 'DM Sans',sans-serif;
+  letter-spacing:3px;
+  color:#aab3bf;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:32px;
+}
+
+.nav-links a {
+  color:#e0e5eb;
+  font-size:12px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.nav-links a:hover { color:var(--gold); }
+
+.nav-button {
+  border:1px solid var(--gold);
+  padding:11px 18px;
+}
+
+.menu-button {
+  display:none;
+  color:white;
+  background:none;
+  border:0;
+  font-size:27px;
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height:740px;
+  background:
+    radial-gradient(circle at 80% 45%,#293b50 0%,transparent 35%),
+    linear-gradient(120deg,#101722,#172536);
+  color:white;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+
+.hero-content {
+  position:relative;
+  z-index:2;
+  padding-top:70px;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:3px;
+  font-weight:700;
+  margin-bottom:25px;
+}
+
+.eyebrow:before {
+  content:"";
+  display:inline-block;
+  width:30px;
+  height:1px;
+  background:var(--gold);
+  vertical-align:middle;
+  margin-right:12px;
+}
+
+.hero h1 {
+  font-family:Manrope,sans-serif;
+  font-size:clamp(45px,7vw,82px);
+  line-height:1.08;
+  letter-spacing:-4px;
+  max-width:850px;
+}
+
+.hero h1 span { color:var(--gold); }
+
+.hero-description {
+  color:#b7c0cc;
+  max-width:550px;
+  margin-top:25px;
+  font-size:15px;
+}
+
+.hero-buttons {
+  display:flex;
+  align-items:center;
+  gap:30px;
+  margin-top:35px;
+}
+
+.btn {
+  display:inline-block;
+  padding:14px 23px;
+  font-size:12px;
+  font-weight:700;
+  transition:.3s;
+}
+
+.btn-gold {
+  background:var(--gold);
+  color:#141b25;
+}
+
+.btn-gold:hover {
+  background:var(--gold-light);
+  transform:translateY(-3px);
+}
+
+.btn-outline {
+  color:white;
+  border:1px solid rgba(255,255,255,.4);
+}
+
+.btn-outline:hover { border-color:var(--gold); }
+
+.hero-decoration {
+  position:absolute;
+  right:-150px;
+  top:130px;
+  width:600px;
+  height:600px;
+  border:1px solid rgba(215,173,96,.25);
+  border-radius:50%;
+}
+
+.hero-decoration:after {
+  content:"";
+  position:absolute;
+  inset:80px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.hero-bottom {
+  margin-top:90px;
+  display:flex;
+  justify-content:space-between;
+  max-width:700px;
+  color:#9ca7b5;
+  font-size:10px;
+  letter-spacing:1px;
+}
+
+/* INTRO */
+
+section { padding:110px 0; }
+
+.intro { background:#efeee8; }
+
+.intro-grid {
+  display:grid;
+  grid-template-columns: .7fr 1.5fr;
+  gap:50px;
+}
+
+.intro h2,
+.section-title {
+  font-family:Manrope,sans-serif;
+  font-size:clamp(35px,4.5vw,57px);
+  line-height:1.2;
+  letter-spacing:-2.5px;
+}
+
+.intro h2 span,
+.section-title span { color:#a27d40; }
+
+.intro p {
+  color:#6c7581;
+  font-size:14px;
+  margin-top:22px;
+  max-width:670px;
+}
+
+/* SERVICES */
+
+.services {
+  background:var(--dark);
+  color:white;
+}
+
+.section-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:35px;
+  margin-bottom:55px;
+}
+
+.section-heading>p {
+  max-width:350px;
+  color:#aeb8c5;
+  font-size:13px;
+}
+
+.service-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:1px solid #ffffff25;
+  border-bottom:1px solid #ffffff25;
+}
+
+.service {
+  padding:30px 20px;
+  border-right:1px solid #ffffff25;
+  transition:.3s;
+}
+
+.service:first-child { padding-left:0; }
+
+.service:last-child { border:0; }
+
+.service:hover { background:#ffffff08; }
+
+.service-number {
+  font-size:11px;
+  color:var(--gold);
+}
+
+.service-icon {
+  font-size:30px;
+  color:var(--gold);
+  margin:30px 0 15px;
+}
+
+.service h3 {
+  font-family:Manrope,sans-serif;
+  font-size:19px;
+  line-height:1.4;
+  margin-bottom:15px;
+}
+
+.service p {
+  font-size:12px;
+  color:#aeb8c5;
+  min-height:90px;
+}
+
+.service a {
+  display:inline-block;
+  color:var(--gold);
+  font-size:11px;
+  font-weight:700;
+  margin-top:15px;
+}
+
+/* PORTFOLIO */
+
+.portfolio { background:var(--cream); }
+
+.portfolio-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:28px;
+  margin-top:45px;
+}
+
+.project-visual {
+  height:330px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.grill { background:#293d37; }
+
+.kritunga { background:#e6d8bb; }
+
+.project-visual h3 {
+  font-family:Manrope,sans-serif;
+  font-size:clamp(35px,5vw,60px);
+  font-weight:800;
+  text-align:center;
+  position:relative;
+  z-index:2;
+  letter-spacing:-3px;
+}
+
+.grill h3 { color:#f8f0df; }
+
+.kritunga h3 { color:#49321e; }
+
+.project-label {
+  position:absolute;
+  top:18px;
+  left:20px;
+  font-size:9px;
+  letter-spacing:2px;
+  color:#ffffffa0;
+}
+
+.kritunga .project-label { color:#715b3b; }
+
+.project-info {
+  padding:18px 0;
+  border-bottom:1px solid #ddd;
+}
+
+.project-info h3 {
+  font-family:Manrope,sans-serif;
+  font-size:19px;
+}
+
+.project-info p {
+  color:#858d97;
+  font-size:11px;
+}
+
+.project-note {
+  margin-top:15px;
+  font-size:10px;
+  color:#818995;
+}
+
+/* ABOUT */
+
+.about {
+  background:var(--dark);
+  color:white;
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:80px;
+}
+
+.about-art {
+  height:420px;
+  background:linear-gradient(140deg,#293b4d,#172332);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.about-art:before {
+  content:"";
+  position:absolute;
+  width:320px;
+  height:320px;
+  border:1px solid #d7ad6070;
+  border-radius:50%;
+  box-shadow:0 0 0 40px #d7ad600a,0 0 0 80px #d7ad6008;
+}
+
+.about-art h3 {
+  position:relative;
+  font:800 55px/.95 Manrope,sans-serif;
+  letter-spacing:-3px;
+}
+
+.about-art h3 span { color:var(--gold); }
+
+.about-copy p {
+  color:#aeb8c5;
+  font-size:13px;
+  margin:20px 0;
+  max-width:500px;
+}
+
+/* PROCESS */
+
+.process { background:#efeee8; }
+
+.process-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  margin-top:50px;
+  border-top:1px solid #d9d7ce;
+}
+
+.process-step {
+  padding:25px 20px 0;
+  border-right:1px solid #d9d7ce;
+}
+
+.process-step:first-child { padding-left:0; }
+
+.process-step:last-child { border:0; }
+
+.process-step span {
+  color:#a27d40;
+  font-size:12px;
+  font-weight:700;
+}
+
+.process-step h3 {
+  font:700 19px Manrope,sans-serif;
+  margin:25px 0 10px;
+}
+
+.process-step p {
+  font-size:12px;
+  color:#737c87;
+}
+
+/* CTA */
+
+.cta {
+  background:#b48a48;
+  color:#161c25;
+}
+
+.cta-content {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:30px;
+}
+
+.cta h2 {
+  font:800 clamp(35px,5vw,58px)/1.15 Manrope,sans-serif;
+  letter-spacing:-2px;
+}
+
+.cta h2 span { color:white; }
+
+/* CONTACT */
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr .85fr;
+  gap:90px;
+}
+
+.contact-info p {
+  font-size:13px;
+  color:#747d88;
+  margin-top:20px;
+}
+
+.contact-detail { margin-top:30px; }
+
+.contact-detail small {
+  display:block;
+  font-size:10px;
+  color:#a27d40;
+  letter-spacing:2px;
+  font-weight:700;
+}
+
+.contact-detail p,
+.contact-detail a {
+  color:var(--text);
+  font-size:14px;
+  font-weight:600;
+  margin-top:5px;
+}
+
+form {
+  background:white;
+  padding:32px;
+  box-shadow:0 15px 45px #1017220b;
+}
+
+form label {
+  display:block;
+  font-size:11px;
+  font-weight:700;
+  margin-bottom:6px;
+}
+
+input,select,textarea {
+  width:100%;
+  border:1px solid #e0e2e4;
+  padding:13px;
+  margin-bottom:18px;
+  font:12px 'DM Sans',sans-serif;
+  background:white;
+  color:#202633;
+}
+
+textarea { resize:vertical; }
+
+form button {
+  border:0;
+  cursor:pointer;
+  font-family:inherit;
+}
+
+.form-note {
+  color:#858d97;
+  font-size:10px;
+  margin-top:12px;
+}
+
+/* FOOTER */
+
+footer {
+  background:#101722;
+  color:white;
+  padding:40px 0 20px;
+}
+
+.footer-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  padding-bottom:30px;
+}
+
+.footer-top p {
+  font-size:12px;
+  color:#aeb8c5;
+}
+
+.footer-bottom {
+  border-top:1px solid #ffffff20;
+  padding-top:18px;
+  display:flex;
+  justify-content:space-between;
+  font-size:10px;
+  color:#9ca7b5;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .service-grid { grid-template-columns:1fr 1fr; }
+  .service:nth-child(2) { border-right:0; }
+  .service:nth-child(3),.service:nth-child(4) {
+    border-top:1px solid #ffffff25;
+  }
+  .about-grid,.contact-grid { gap:40px; }
+}
+
+@media(max-width:650px) {
+  .nav { height:72px; }
+  .menu-button { display:block; }
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:72px;
+    left:0;
+    width:100%;
+    padding:25px;
+    background:#101722;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .nav-links.open { display:flex; }
+  .hero { min-height:680px; }
+  .hero h1 { font-size:49px; letter-spacing:-2px; }
+  .hero-description { font-size:13px; }
+  .hero-bottom { margin-top:65px; }
+  section { padding:75px 0; }
+  .intro-grid,.about-grid,.contact-grid { grid-template-columns:1fr; }
+  .section-heading { display:block; }
+  .section-heading>p { margin-top:20px; }
+  .service-grid,.portfolio-grid { grid-template-columns:1fr; }
+  .service,.service:first-child {
+    padding:25px 0;
+    border-right:0;
+    border-bottom:1px solid #ffffff25;
+  }
+  .service p { min-height:0; }
+  .about-art { height:330px; }
+  .process-grid { grid-template-columns:1fr 1fr; }
+  .process-step {
+    padding:22px 12px;
+    border-top:1px solid #d9d7ce;
+  }
+  .process-step:nth-child(odd) { padding-left:0; }
+  .process-step:nth-child(even) { border-right:0; }
+  .cta-content { display:block; }
+  .cta .btn { margin-top:25px; }
+  form { padding:23px; }
+  .footer-top { flex-wrap:wrap; }
+  .footer-bottom { flex-wrap:wrap; gap:12px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="logo">
+      <span class="logo-mark">W<span>R</span></span>
+      <span class="logo-name">web<span>region</span>
+        <small>IDEAS INTO IMPACT</small>
+      </span>
+    </a>
+
+    <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#contact" class="nav-button">Let's Talk ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-decoration"></div>
+
+  <div class="container hero-content">
+    <p class="eyebrow">DIGITAL GROWTH PARTNER · HYDERABAD</p>
+
+    <h1>
+      Make your business<br>
+      <span>impossible to ignore.</span>
+    </h1>
+
+    <p class="hero-description">
+      We build thoughtful websites, create meaningful digital content
+      and help ambitious businesses get discovered online.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#contact" class="btn btn-gold">Start a Project ↗</a>
+      <a href="#work" class="btn btn-outline">Explore Our Work ↓</a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>STRATEGY-LED · DESIGN-FOCUSED · BUILT FOR GROWTH</span>
+      <span>01 / 04</span>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="container intro-grid">
+    <div>
+      <p class="eyebrow" style="color:#9b773d">A CREATIVE DIGITAL AGENCY</p>
+    </div>
+
+    <div>
+      <h2>Good businesses deserve<br>
+        <span>great digital experiences.</span>
+      </h2>
+
+      <p>
+        Your website is often the first conversation a customer has with
+        your brand. We make that first impression count — with clear
+        strategy, polished design and digital experiences created around
+        your goals.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2 class="section-title">Digital services,<br>
+          <span style="color:var(--gold)">real-world impact.</span>
+        </h2>
+      </div>
+
+      <p>
+        From your first online presence to your next stage of growth,
+        we bring the right creative and digital skills together.
+      </p>
+    </div>
+
+    <div class="service-grid">
+
+      <article class="service">
+        <span class="service-number">01 / WEBSITE</span>
+        <div class="service-icon">⌘</div>
+        <h3>Website Design<br>& Development</h3>
+        <p>
+          Modern, responsive websites that explain what you do,
+          build trust and turn visitors into enquiries.
+        </p>
+        <a href="#contact">Build your website ↗</a>
+      </article>
+
+      <article class="service">
+        <span class="service-number">02 / SEO</span>
+        <div class="service-icon">⌕</div>
+        <h3>Search Engine<br>Optimisation</h3>
+        <p>
+          Improve your visibility in search with useful content,
+          on-page optimisation and a clear SEO foundation.
+        </p>
+        <a href="#contact">Get discovered ↗</a>
+      </article>
+
+      <article class="service">
+        <span class="service-number">03 / MARKETING</span>
+        <div class="service-icon">◎</div>
+        <h3>Social Media<br>& Digital Marketing</h3>
+        <p>
+          Consistent social presence, campaign planning and
+          creative communication that keeps your brand relevant.
+        </p>
+        <a href="#contact">Grow your reach ↗</a>
+      </article>
+
+      <article class="service">
+        <span class="service-number">04 / CONTENT</span>
+        <div class="service-icon">▶</div>
+        <h3>Video & Content<br>Production</h3>
+        <p>
+          Short-form videos, reels and visual content designed
+          to tell your story and connect with your audience.
+        </p>
+        <a href="#contact">Create content ↗</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="work">
+  <div class="container">
+
+    <p class="eyebrow" style="color:#9b773d">SELECTED PROJECTS</p>
+
+    <div class="section-heading">
+      <h2 class="section-title">
+        Work that gives<br><span>brands a presence.</span>
+      </h2>
+
+      <p>
+        Projects featured on our existing website.
+        Add approved live links and actual screenshots before publishing.
+      </p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <article>
+        <div class="project-visual grill">
+          <span class="project-label">PROJECT PREVIEW</span>
+          <h3>GRILL<br>COTTAGE</h3>
+        </div>
+        <div class="project-info">
+          <h3>Grill Cottage</h3>
+          <p>Restaurant · Website project</p>
+        </div>
+      </article>
+
+      <article>
+        <div class="project-visual kritunga">
+          <span class="project-label">PROJECT PREVIEW</span>
+          <h3>KRITUNGA</h3>
+        </div>
+        <div class="project-info">
+          <h3>Kritunga</h3>
+          <p>Restaurant · Website project</p>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="project-note">
+      Illustrative project artwork, not screenshots of the original client websites.
+    </p>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+
+    <div class="about-art">
+      <h3>IDEAS<br>INTO<br><span>IMPACT.</span></h3>
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow">ABOUT WEB REGION</p>
+
+      <h2 class="section-title">
+        Small details.<br>
+        <span style="color:var(--gold)">Big-picture thinking.</span>
+      </h2>
+
+      <p>
+        Web Region is a Hyderabad-based digital agency helping
+        businesses build a stronger presence online.
+      </p>
+
+      <p>
+        We bring design, technology and content together to make
+        your brand easier to find, understand and remember.
+      </p>
+
+      <p>
+        Whether you are starting from scratch or improving what
+        you already have, we focus on practical solutions that
+        support your business goals.
+      </p>
+
+      <a href="#contact" class="btn btn-outline">Tell Us About Your Business ↗</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+
+    <p class="eyebrow" style="color:#9b773d">HOW WE WORK</p>
+
+    <h2 class="section-title">
+      A clear process.<br>
+      <span>Better outcomes.</span>
+    </h2>
+
+    <div class="process-grid">
+
+      <div class="process-step">
+        <span>01</span>
+        <h3>Discover</h3>
+        <p>We learn about your business, audience, goals and what success should look like.</p>
+      </div>
+
+      <div class="process-step">
+        <span>02</span>
+        <h3>Plan</h3>
+        <p>We shape the structure, content and creative direction before production begins.</p>
+      </div>
+
+      <div class="process-step">
+        <span>03</span>
+        <h3>Create</h3>
+        <p>We design, develop and refine the work with your feedback along the way.</p>
+      </div>
+
+      <div class="process-step">
+        <span>04</span>
+        <h3>Launch & Improve</h3>
+        <p>We help you go live and identify practical next steps for improvement.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container cta-content">
+    <div>
+      <p class="eyebrow" style="color:#473820">HAVE A PROJECT IN MIND?</p>
+      <h2>Let's make your next<br>
+        <span>move a meaningful one.</span>
+      </h2>
+    </div>
+
+    <a href="#contact" class="btn btn-outline">Talk to Web Region ↗</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-info">
+      <p class="eyebrow" style="color:#9b773d">GET IN TOUCH</p>
+
+      <h2 class="section-title">
+        Let's start<br>
+        <span>something good.</span>
+      </h2>
+
+      <p>
+        Tell us a little about what you need.
+        We'll get back to you to discuss the next steps.
+      </p>
+
+      <div class="contact-detail">
+        <small>CALL</small>
+        <a href="tel:+919676451557">+91 96764 51557</a>
+      </div>
+
+      <div class="contact-detail">
+        <small>EMAIL</small>
+        <a href="mailto:webregion@gmail.com">webregion@gmail.com</a>
+      </div>
+
+      <div class="contact-detail">
+        <small>VISIT</small>
+        <p>
+          Flat No. 804, 8th Floor,<br>
+          Babu Khan Estates, Basheerbagh,<br>
+          Hyderabad – 500029
+        </p>
+      </div>
+    </div>
+
+    <form id="enquiryForm">
+
+      <label for="name">Your name</label>
+      <input id="name" name="name" required placeholder="Enter your name">
+
+      <label for="phone">Phone number</label>
+      <input id="phone" name="phone" required placeholder="Your contact number">
+
+      <label for="service">What can we help with?</label>
+      <select id="service" name="service">
+        <option>Website Design & Development</option>
+        <option>SEO</option>
+        <option>Social Media & Digital Marketing</option>
+        <option>Video & Content Production</option>
+        <option>Multiple Services</option>
+      </select>
+
+      <label for="message">Project details</label>
+      <textarea id="message" name="message" rows="4"
+        placeholder="Tell us about your business and requirements"></textarea>
+
+      <button class="btn btn-gold" type="submit">
+        Send Enquiry on WhatsApp ↗
+      </button>
+
+      <p class="form-note">
+        Your enquiry will open in WhatsApp. This website does not store form submissions.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-top">
+
+    <a href="#home" class="logo">
+      <span class="logo-mark">W<span>R</span></span>
+      <span class="logo-name">web<span>region</span>
+        <small>IDEAS INTO IMPACT</small>
+      </span>
+    </a>
+
+    <p>Designing digital experiences<br>for businesses ready to grow.</p>
+
+    <a href="#home" style="color:var(--gold);font-size:11px">
+      BACK TO TOP ↑
+    </a>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Web Region. All rights reserved.</span>
+    <span>Hyderabad, India</span>
+  </div>
+</footer>
+
+<script>
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
+
+menuButton.addEventListener("click", function() {
+  const opened = navLinks.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", opened);
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const service = document.getElementById("service").value;
+  const message = document.getElementById("message").value.trim();
+
+  const whatsappMessage =
+    "Hello Web Region! I would like to discuss a project.\n\n" +
+    "Name: " + name + "\n" +
+    "Phone: " + phone + "\n" +
+    "Service: " + service + "\n" +
+    "Project details: " + (message || "Not provided");
+
+  const whatsappURL =
+    "https://wa.me/919676451557?text=" +
+    encodeURIComponent(whatsappMessage);
+
+  window.open(whatsappURL, "_blank", "noopener,noreferrer");
+});
+</script>
+
+</body>
+</html>

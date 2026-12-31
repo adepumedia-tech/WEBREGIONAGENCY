@@ -13,14 +13,6 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-@font-face {
-  font-family: "BARON";
-  src: url("/fonts/BARON.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   --blue: #62A7EA;
   --blue-light: #A9D9FF;
@@ -84,11 +76,15 @@ button, input, textarea, select {
 }
 
 .logo-image {
-  width: 92px;
-  height: 62px;
+  width: 96px;
+  height: 66px;
   object-fit: contain;
   display: block;
   flex-shrink: 0;
+  background: #ffffff;
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(12,27,72,.10);
   transition: transform .3s ease;
 }
 
@@ -97,9 +93,9 @@ button, input, textarea, select {
 }
 
 .logo-name {
-  font-family: "BARON", 'Manrope', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-size: 25px;
-  font-weight: normal;
+  font-weight: 800;
   letter-spacing: 1.5px;
   line-height: 1.1;
   color: var(--navy);
@@ -126,7 +122,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(244,250,255,.94);
+  background: rgba(244,250,255,.96);
   backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(12,27,72,.08);
 }
@@ -963,11 +959,8 @@ footer {
 }
 
 footer .logo-image {
-  width: 92px;
-  height: 62px;
-  background: white;
-  border-radius: 8px;
-  padding: 4px;
+  width: 96px;
+  height: 66px;
 }
 
 footer .logo-name {
@@ -1135,6 +1128,8 @@ footer .logo-name small {
   .logo-image {
     width: 66px;
     height: 48px;
+    padding: 3px;
+    border-radius: 7px;
   }
 
   .logo-name {
@@ -1308,7 +1303,7 @@ footer .logo-name small {
 
   footer .logo-image {
     width: 70px;
-    height: 48px;
+    height: 50px;
   }
 
   .whatsapp-float {
@@ -1347,9 +1342,11 @@ footer .logo-name small {
 
     <a href="#home" class="logo" aria-label="Web Region Home">
       <img
-        src="/images/web-region-logo.webp"
+        src="./images/web-region-logo.webp"
         alt="Web Region Logo"
         class="logo-image"
+        width="96"
+        height="66"
       >
       <span class="logo-name">
         web region
@@ -1362,6 +1359,7 @@ footer .logo-name small {
       id="menuButton"
       aria-label="Open navigation"
       aria-expanded="false"
+      aria-controls="navLinks"
     >☰</button>
 
     <nav class="nav-links" id="navLinks">
@@ -1744,9 +1742,11 @@ footer .logo-name small {
   <div class="container footer-top">
     <a href="#home" class="logo" aria-label="Web Region Home">
       <img
-        src="/images/web-region-logo.webp"
+        src="./images/web-region-logo.webp"
         alt="Web Region Logo"
         class="logo-image"
+        width="96"
+        height="66"
       >
 
       <span class="logo-name">
@@ -1797,6 +1797,10 @@ const navLinks = document.getElementById("navLinks");
 menuButton.addEventListener("click", function() {
   const opened = navLinks.classList.toggle("open");
   menuButton.setAttribute("aria-expanded", opened);
+  menuButton.setAttribute(
+    "aria-label",
+    opened ? "Close navigation" : "Open navigation"
+  );
   menuButton.textContent = opened ? "✕" : "☰";
 });
 
@@ -1804,6 +1808,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("open");
     menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation");
     menuButton.textContent = "☰";
   });
 });
